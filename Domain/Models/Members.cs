@@ -6,5 +6,5 @@ public class Members
     public string FullName { get; set; } = "";
     public string Email { get; set; } = "";
     public string Phone { get; set; } = "";
-    public DateOnly MembershipDate { get; set; }
+    public DateTime MembershipDate { get; set; }
 }

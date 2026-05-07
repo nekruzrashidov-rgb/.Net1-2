@@ -40,3 +40,4 @@ C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\WebApi\obj\Debug\net10.0\re
 C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\WebApi\obj\Debug\net10.0\WebApi.pdb
 C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\WebApi\obj\Debug\net10.0\WebApi.genruntimeconfig.cache
 C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\WebApi\obj\Debug\net10.0\ref\WebApi.dll
+C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\WebApi\obj\Debug\net10.0\WebApi.sourcelink.json

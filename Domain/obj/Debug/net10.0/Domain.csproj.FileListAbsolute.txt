@@ -9,3 +9,4 @@ C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\Domain\obj\Debug\net10.0\Do
 C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\Domain\obj\Debug\net10.0\refint\Domain.dll
 C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\Domain\obj\Debug\net10.0\Domain.pdb
 C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\Domain\obj\Debug\net10.0\ref\Domain.dll
+C:\Users\2026\OneDrive\Desktop\.Net1\week1\Less-2\hw\Domain\obj\Debug\net10.0\Domain.sourcelink.json

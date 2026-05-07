@@ -15,8 +15,9 @@ create table members
 	FullName varchar(150) not null,
 	Phone varchar(20),
 	Email varchar(150),
-	MembershipDate date
+	MembershipDate timestamp
 )
+
 
 
 create table borrowings
@@ -24,12 +25,11 @@ create table borrowings
 	BorrowingId serial primary key,
 	BookId int references books(BookId),
 	MemberId int references members(MemberId),
-	BorrowDate date,
-	DueDate date,
-	ReturnDate date,
+	BorrowDate timestamp,
+	DueDate timestamp,
+	ReturnDate timestamp,
 	Fine numeric(10,2)
 )
-
 
 
 INSERT INTO Books (Title, Genre, PublicationYear, TotalCopies, AvailableCopies)

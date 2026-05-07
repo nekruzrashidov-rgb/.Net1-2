@@ -125,14 +125,31 @@ public class AnalyticService : IAnalyticService
         return await connection.ExecuteScalarAsync<string>(sql);
     }
 
-    public Task<Members?> GetFirstOverdueMemberAsync()
+    public async Task<Members?> GetFirstOverdueMemberAsync()
     {
-        throw new NotImplementedException();
+        using var connection = context.GetConnection();
+        connection.Open();
+
+        var sql = @"select m.member_id as MemberId, m.full_name as FullName
+                from members m join borrowings br on m.member_id = br.member_id
+                where br.return_date is null and br.due_date < current_date
+                order by br.due_date desc
+                limit 1";
+        return await connection.QueryFirstOrDefaultAsync<Members>(sql);
     }
 
-    public Task<List<Members>> GetTop5MembersAsync()
+    public async Task<List<Members>> GetTop5MembersAsync()
     {
-        throw new NotImplementedException();
+        using var connection = context.GetConnection();
+        connection.Open();
+
+        var sql = @"select m.member_id as MemberId, m.full_name as FullName
+                    from members m
+                    join borrowings br on m.member_id = br.member_id
+                    group by m.member_id, m.full_name
+                    order by count(br.borrowing_id) desc
+                    limit 5";
+        return (await connection.QueryAsync<Members>(sql)).ToList();
     }
 
     public Task<List<Books>> GetBooksBorrowedMoreThan5Async()

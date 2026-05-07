@@ -3,8 +3,10 @@ namespace Infrastructure.Services;
 using Dapper;
 using Domain.Models;
 using Infrastructure.Data;
+using Infrastructure.Interfaces;
 
-public class BorrowingService
+
+public class BorrowingService : IBorrowingService
 {
     private readonly DataContext context = new();
 
